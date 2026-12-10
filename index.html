@@ -1,130 +1,207 @@
 <!DOCTYPE html>
-<html>
-<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mrda(7) - software developer/architect/manager - User Commands</title>
-  
-  <style type="text/css">
+<meta name="description" content="Resume of Michael Davies - software developer, architect, and manager - in man page format.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #222222;
+    --bg: #ffffff;
+    --link: #222222;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #d0d0d0;
+      --bg: #1a1a1a;
+      --link: #8ecbff;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas,
+                 "Liberation Mono", monospace;
+    font-size: 0.75rem;
+    color: var(--fg);
+    background-color: var(--bg);
+    margin: 20px 16px 20px 20px;
+    max-width: 645px;
+    overflow-wrap: anywhere;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  pre.manheader {
+    margin: 10px 0 0 0;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  h2 {
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin: 15px 0 0 0;
+  }
+
+  p {
+    margin: 0 0 10px 50px;
+  }
+
+  p.depth-1-strong {
+    font-weight: bold;
+  }
+
+  p.depth-2, ul.depth-2 {
+    margin-left: 70px;
+  }
+
+  p.depth-3, ul.depth-3 {
+    margin-left: 90px;
+  }
+
+  ul.man-list {
+    list-style: none;
+    margin: 0 0 10px 70px;
+    padding: 0;
+  }
+
+  ul.man-list li {
+    margin: 0 0 2px 0;
+  }
+
+  ul.man-list li::before {
+    content: "* ";
+  }
+
+  ul.roles {
+    list-style: none;
+    margin: 0 0 10px 70px;
+    padding: 0;
+  }
+
+  ul.roles li::before {
+    content: "- ";
+  }
+
+  .bottomcut {
+    margin-bottom: 0;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 1px;
+  }
+
+  @media print {
     body {
-      font-family: monospace;
-      font-size: 12px;
-      color: #222222;
-      margin: 20px 10px 0px 20px;
-      text-align: left;
+      color: #000000;
+      background-color: #ffffff;
+      max-width: none;
+      margin: 10mm;
     }
-    .manheader {
-      font-family: monospace;
-      font-size: 12px;
-      margin: 10px 0px 0px 0px;
+
+    a {
+      color: #000000;
     }
-    h1 {
-      font-size: 12px;
-      font-weight: bold;
-      margin: 15px 0px 0px 0px;
+
+    li {
+      break-inside: avoid;
     }
-    .subtextheader {
-      margin: 0px 0px 10px 50px;
-      width: 575px;
-      font-weight: bold;
-    }
-    .subtext {
-      margin: 0px 0px 10px 50px;
-      width: 575px;
-    }
-    .doublesubtext {
-      margin: 0px 0px 10px 70px;
-      width: 525px;
-    }
-    .triplesubtext {
-      margin: 0px 0px 10px 90px;
-      width: 475px;
-    }
-    .bottomcut {
-      margin-bottom: 0px;
-    }
-    a, a.active, a.visited, a.hover {
-      color: #222222;
-      text-decoration: underline;
-    }
-    .footer {
-      margin: 10px 0px 20px 0px;
-      color: #CCCCCC;
-    }
-    .linkfloater {
-      position: absolute;
-      top: 5px;
-      right: 5px;
-      padding: 5px;
-      text-align: right;
-      background-color: #222222;
-      color: #FFFFFF;
-    }
-    .linkfloater a:link, .linkfloater a:visited, .linkfloater a:hover {
-      color: #00FF00;
-      text-decoration: underline;
-    }
-  </style>
+  }
+</style>
 </head>
 <body>
 
-<pre class="manheader">MRDA(7)                           User Commands                                   MRDA(7)
-</pre>
-<h1>NAME</h1>
-<p class="subtext">
+<header>
+<h1 class="sr-only">mrda(7) &mdash; Michael Davies, software developer, architect, and manager</h1>
+<pre class="manheader">MRDA(7)                           User Commands                                  MRDA(7)</pre>
+</header>
+
+<main>
+<h2>NAME</h2>
+<p>
   Michael Davies - software developer/architect/manager
 </p>
 
-<h1>SYNOPSIS</h1>
-<p class="subtext">
-  mrda [--developer] [--architect] [--leader] [--community] [--other] <br>
+<h2>SYNOPSIS</h2>
+<p>
+  mrda [--developer] [--architect] [--leader] [--community] [--other]
 </p>
 
-<h1>SUMMARY</h1>
-<p class="subtext">
-  I'm passionate &amp; customer-focused, and able to develop software, lead
-  teams, architect systems, and find innovative solutions to deliver great
-  outcomes.
+<h2>SUMMARY</h2>
+<p>
+  I build and lead teams that ship reliable software &mdash; from embedded
+  systems to OpenShift control planes &mdash; bridging the gap between deep
+  technical work and business outcomes.
 </p>
-<p class="subtext">
-  My proven skills span many technology domains in a wide range of industries,
-  and this gives me the ability to bridge the divide between technology and
-  business. I am capable of leading design discussions around a whiteboard,
-  mentoring developers, explaining technical concepts to project managers and
-  clients, collaborating remotely with the open-source community, and
-  presenting at conferences.
+<p>
+  I lead design discussions around a whiteboard, mentor developers, explain
+  technical concepts to project managers and clients, collaborate remotely
+  with the open-source community, and present at conferences.
 </p>
-<p class="subtext">
-  I think cross functionally, applying expertise gained from large to small
-  sized companies, including those in open-source, defence, telecommunications
-  and aerospace domains. I thrive on new challenges and love to drive
-  continuous improvement in organisations.
+<p>
+  I've applied this expertise in companies large and small, across open-source,
+  defence, telecommunications, and aerospace domains.
 </p>
-<p class="subtext">
-My expertise includes:<br>
-<p class="doublesubtext">
-* Software Development<br>
-* Software Engineering Management<br>
-* Software Architecture<br>
-* Open-Source Software and Community<br>
-* Problem Solving and Lateral Thinking<br>
-* SCRUM and Agile Methodology<br>
-* Public Speaking<br>
-</p>
-</p>
-<h1>OPTIONS</h1>
-<p class="subtextheader">
+<p>My expertise includes:</p>
+<ul class="man-list">
+  <li>Software Development</li>
+  <li>Software Engineering Management</li>
+  <li>Software Architecture</li>
+  <li>Open-Source Software and Community</li>
+  <li>Adoption of AI-assisted development</li>
+  <li>Problem Solving and Lateral Thinking</li>
+  <li>SCRUM and Agile Methodology</li>
+  <li>Public Speaking</li>
+</ul>
+
+<h2>OPTIONS</h2>
+<p class="depth-1-strong">
   --developer
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Extensive experience developing software in many languages including python,
   golang, C, ansible, bash, Java and perl, developing on or for Linux, Windows,
   and Mac OS X platforms.  Some highlights are:
 </p>
-<p class="triplesubtext">
+<p class="depth-3">
   Ensuring Red Hat's product suite worked as expected across amd64, ppc64le,
   s390x, and arm64. This included OpenShift and OpenStack, as well as tooling
   such as helm and building multi-architecture manifest-listed container images.
 </p>
-<p class="triplesubtext">
+<p class="depth-3">
+  Led my team at Red Hat to adopt AI in day-to-day development, well beyond
+  using AI for chat: we've integrated agentic AI assistants across the SDLC
+  &mdash; scoping, implementation, testing, and code review. This is built
+  on Claude Code and OpenCode, custom MCP servers connecting our tools and
+  data to the models, and building experience across Anthropic Claude,
+  OpenAI ChatGPT, Google Gemini, and Z.ai GLM models. It's changed how the
+  team works &mdash; new engineers ramp faster, and the senior engineers
+  review architecture rather than nitpicks.
+</p>
+<p class="depth-3">
   Development in python and ansible, adding support for baremetal server
   provisioning to the Rackspace Private Cloud (RPC) product. This involved
   contributing to the <a href="https://github.com/openstack/ironic">ironic</a>,
@@ -133,91 +210,90 @@ My expertise includes:<br>
   OpenStack projects and starting the
   <a href="https://github.com/openstack/openstack-ansible-ironic">
   openstack-ansible-ironic</a> project.  Backported this new functionality into
-  an existing supported product release to ensure the satisfaction of a
-  strategic customer.  Some of my OpenStack commits are listed here:
+  an existing supported product release to meet a strategic customer's
+  deadline.  Some of my OpenStack commits are listed here:
   <a href="https://mrda.io/resume/openstack.html">https://mrda.io/resume/openstack.html</a>
 </p>
-<p class="triplesubtext">
+<p class="depth-3">
   Represented Rackspace at OpenStack Summits, design mid-cycles, and
   other open-source conferences, giving presentations and participating in
   design discussions.
 </p>
-<p class="triplesubtext">
-  Development of a sit-in simulator and embedded system written in C and Fortan,
-  controlled via an X-Windows application written in C++ that resulted in the
-  on-time and on-budget delivery of a challenging project that won an Australian
-  government award for small project delivery.
+<p class="depth-3">
+  Led the team that developed a sit-in simulator and embedded system in C and
+  Fortran, controlled via an X-Windows application written in C++, delivering
+  the challenging project on time and on-budget. The project won an
+  Australian government award for small project delivery.
 </p>
-<p class="triplesubtext">
-  Refactoring of a Java Virtual Machine (JVM) written in C running on a
-  Smartcard Operating System to enable speed/size trade-offs to be analysed, and adding
-  support for additional cryptographic algorithms.
+<p class="depth-3">
+  Refactored a Java Virtual Machine (JVM) written in C running on a
+  Smartcard Operating System to enable speed/size trade-offs to be analysed,
+  and added support for additional cryptographic algorithms.
 </p>
-<p class="triplesubtext">
-  Development of a distributed C++, POSIX threaded, TCP/IP client/server
-  application running on Linux and Solaris, allowing compute intensive
-  bottlenecks to be overcome through parallelisation.
+<p class="depth-3">
+  Developed a distributed C++, POSIX threaded, TCP/IP client/server
+  application running on Linux and Solaris, overcoming compute intensive
+  bottlenecks through parallelisation.
 </p>
-<p class="triplesubtext">
+<p class="depth-3">
   Handheld GPS application development in python, with Linux kernel modifications
   in C.
 </p>
-<p class="triplesubtext">
-  Reverse engineered, and reimplemented in bash, a deployment system for a
-  complex multi-node cloud-hosted PHP application that made use of mysql,
-  redis, varnish, and nginx in an AWS environment.
+<p class="depth-3">
+  Reverse engineered and reimplemented in bash a deployment system for a
+  complex multi-node cloud-hosted PHP application using mysql, redis, varnish,
+  and nginx in an AWS environment.
 </p>
-<p class="triplesubtext">
-  Development of a decoupled, fully redundant set of distributed Java services,
-  using Apache ServiceMix and ActiveMQ, to provide a business-critical,
+<p class="depth-3">
+  Developed a decoupled, fully redundant set of distributed Java services,
+  using Apache ServiceMix and ActiveMQ, delivering a business-critical,
   multi-region, multi-brand, customer web facing capability.
 </p>
-<p class="triplesubtext">
-  Creation of local development environments that simulate production
+<p class="depth-3">
+  Created local development environments that simulate production
   cloud-hosted web applications using docker and shell-scripting.
 </p>
-<p class="triplesubtext">
-  Developer of <a href="https://github.com/mrda/junkcode/">junkcode</a> and
-  useful miscellania.
+<p class="depth-3">
+  Developer of <a href="https://github.com/mrda/junkcode/">junkcode</a>, a
+  collection of miscellaneous useful tools.
 </p>
 
-<p class="subtextheader">
+<p class="depth-1-strong">
   --architect
 </p>
-<p class="doublesubtext">
-  Overseas secondment to Illinois, USA for 6 months joining a team of
-  architects planning the merging of 3 acquired competing products,
-  implemented in enterprise Java and .NET technologies, into
-  a new single product line.
+<p class="depth-2">
+  Seconded to Illinois, USA for 6 months to join a team of architects
+  consolidating 3 acquired competing products, implemented in enterprise
+  Java and .NET technologies, into a new single product line.
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Designed approaches for migrating customers and services as a result of
   company mergers, allowing new customers to sign-up while providing a seamless
   migration path for existing customers.
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Led the technical activities for a new system to qualify customers prior to
   signup, creating an evolving product roadmap, developing architecture and
-  design artefacts in UML, ownership of the XML data model, and providing
-  support to the development team.
+  design artefacts in UML, owning the XML data model, and supporting the
+  development team.
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Primary technical contact for the integration of a cloud-hosted application
-  into the existing staff workflow. Day-to-day management of the development
-  team building integration web services, and management of the external
-  sofwtare vendor.  The end result was the adoption of a new CRM system, and
+  into the existing staff workflow. Managed the development team building
+  integration web services day-to-day, and managed the external software
+  vendor.  The end result was the adoption of a new CRM system, and
   the deprecation of an existing home-grown solution.
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Led the Requirements Gathering and Software Architecture discussions in
   pre-sales and pre-project start up capacities at different organisations
   across several projects.
 </p>
 
-<p class="subtextheader">
+<p class="depth-1-strong">
   --leader
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Led a team of software developers to develop and test Control Plane
   components for OpenShift across multiple overlapping releases. This role
   combined People Management with Technical Leadership, managing feature teams
@@ -225,32 +301,32 @@ My expertise includes:<br>
   changes from upstream projects, and coordinating the work output of teams
   comprising hundreds of engineers.
 </p>
-<p class="doublesubtext">
-  Oversaw the development of a family of related products – a smartcard
+<p class="depth-2">
+  Oversaw the development of a family of related products &ndash; a smartcard
   operating system, a Windows application for loading applets onto the
-  smartcard, and an e-wallet applet – across a team of 30 software engineers,
+  smartcard, and an e-wallet applet &ndash; across a team of 30 software engineers,
   ensuring timely delivery and an integrated release schedule.
 </p>
-<p class="doublesubtext">
-  Leading a team of work-from-home software developers geographically spread
+<p class="depth-2">
+  Led a team of work-from-home software developers geographically spread
   across Australia, all contributing to an upstream open-source project,
-  providing coverage over different domain areas so as to build a
+  providing coverage over different domain areas to build a
   cross-functional skunkworks team.
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Started a new project and led a team to develop Java software on a mobile
   phone: from initial customer contact, requirements gathering, through to
   design and prototyping. This was made more challenging as the customer was
   based in Tokyo, Japan but resulted in building a relationship with a new
   customer in a different market than we had been operating in.
 </p>
-<p class="doublesubtext">
-  Lead and managed the day-to-day activities for a 20-person team supporting
+<p class="depth-2">
+  Led and managed the day-to-day activities for a 20-person team supporting
   customer &amp; staff web applications. This involved both strategic planning
   while providing day-to-day support, allowing business-as-usual activities to
   continue while planning for the replacement and retirement of tools.
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Managed 35 cross-functional developers, including HTML/CSS designers,
   Javascript and PHP developers, and devops engineers: creating career
   development plans, providing performance feedback, refining and documenting
@@ -261,149 +337,136 @@ My expertise includes:<br>
   response to strong growth in the business.
 </p>
 
-<p class="subtextheader">
+<p class="depth-1-strong">
   --community
 </p>
-<p class="doublesubtext">
-  Passionate about Linux and open-source, I've been continuously involved with
-  the FOSS community since I started using Red Hat Linux 5.0 and Linux kernel
-  0.99.something, contributing and supporting the community in a number of ways.
+<p class="depth-2">
+  I've been continuously involved with the FOSS community since I started
+  using Red Hat Linux 5.0 and a 0.99-series Linux kernel, contributing and
+  supporting the community in a number of ways.
 </p>
-<p class="triplesubtext">
-  * 2017 winner of the
-  <a href="https://en.wikipedia.org/wiki/Linux_Australia#The_Rusty_Wrench_award">
-  Rusty Wrench award</a>, for services to the Australian Open Source community.
-</p>
-<p class="triplesubtext">
-  * Lead organiser of the <a href="https://linux.conf.au">linux.conf.au</a> 2004
-  conference held in Adelaide, Australia
-</p>
-<p class="triplesubtext">
-  * Program Chair for <a href="https://linux.conf.au">linux.conf.au</a>
-  conference for over 10 years (2004, 2010-2019)
-</p>
-<p class="triplesubtext">
-  * Member of the <a href="https://linux.conf.au">linux.conf.au</a> Papers
-  Committee, 2004-2019
-</p>
-<p class="triplesubtext">
-  * Regular member of the <i>Ghosts of Conference Past</i> team tasked with
-  bootstrapping the local organising team for the linux.conf.au conference.
-</p>
-<p class="triplesubtext">
-  * Governing Council Member, <a href="https://linux.org.au">Linux Australia
-  </a> 2004
-</p>
-<p class="triplesubtext">
-  * Creator and maintainer of <a href="https://planet.linux.org.au">
-  Planet Linux Australia</a> blog aggregator
-</p>
+<ul class="man-list depth-3">
+  <li>2017 winner of the
+    <a href="https://en.wikipedia.org/wiki/Linux_Australia#The_Rusty_Wrench_award">
+    Rusty Wrench award</a>, for services to the Australian Open Source community.</li>
+  <li>Lead organiser of the <a href="https://linux.conf.au">linux.conf.au</a> 2004
+    conference held in Adelaide, Australia</li>
+  <li>Program Chair for <a href="https://linux.conf.au">linux.conf.au</a>
+    conference for over 10 years (2004, 2010-2019)</li>
+  <li>Member of the <a href="https://linux.conf.au">linux.conf.au</a> Papers
+    Committee, 2004-2019</li>
+  <li>Regular member of the <i>Ghosts of Conference Past</i> team tasked with
+    bootstrapping the local organising team for the linux.conf.au conference.</li>
+  <li>Governing Council Member, <a href="https://linux.org.au">Linux
+    Australia</a> 2004</li>
+  <li>Creator and maintainer of
+    <a href="https://planet.linux.org.au">Planet Linux Australia</a>
+    blog aggregator</li>
+</ul>
 
-<p class="subtextheader">
+<p class="depth-1-strong">
   --other
 </p>
-<p class="doublesubtext">
+<p class="depth-2">
   Recorded public presentations:
 </p>
-<p class="triplesubtext">
-  * <a href="https://www.youtube.com/watch?v=taAtFJ7_4qE">
-  Openstack, Ansible &amp; Ironic, Making Baremetal Deployments Easy</a>,
-  Openstack Summit, Barcelona 2016<br>
-  * <a href="https://www.youtube.com/watch?v=Fbg2txfYbaM">
-  Getting your CFP abstract accepted 101</a>, linux.conf.au, Perth 2014<br>
-</p>
-<p class="doublesubtext">
+<ul class="man-list depth-3">
+  <li><a href="https://www.youtube.com/watch?v=taAtFJ7_4qE">
+    OpenStack, Ansible &amp; Ironic, Making Baremetal Deployments Easy</a>,
+    OpenStack Summit, Barcelona 2016</li>
+  <li><a href="https://www.youtube.com/watch?v=Fbg2txfYbaM">
+    Getting your CFP abstract accepted 101</a>, linux.conf.au, Perth 2014</li>
+</ul>
+<p class="depth-2">
   Certifications
 </p>
-<p class="triplesubtext">
-  * Master of Arts, Moody<br>
-  * Bachelor of Science (Ma. &amp; CompSci), University of Adelaide<br>
-  * Red Hat Certified Engineer (RHCE), id: 110-995-354<br>
-  * Certified Scrum Master<br>
-  * First Aid certificate (incl. cardiopulmonary resuscitation)
+<ul class="man-list depth-3">
+  <li>Master of Arts, Moody Bible Institute</li>
+  <li>Bachelor of Science (Ma. &amp; CompSci), University of Adelaide</li>
+  <li>Red Hat Certified Engineer (RHCE), id: 110-995-354</li>
+  <li>Certified Scrum Master</li>
+</ul>
+<p class="depth-2">
+  Miscellanea
 </p>
-<p class="doublesubtext">
-  Miscellania
-</p>
-<p class="triplesubtext">
-  * I'm an avid 
-<a href="http://www.parkrun.com.au/results/athleteresultshistory/?athleteNumber=1591603">
-  parkrun</a> <a href="https://www.strava.com/athletes/255792">runner</a><br>
-  * Also, the first and only person to 
-  <a href="https://www.youtube.com/watch?v=0MCVHKU0-bE">have</a>
-  <a href="https://www.youtube.com/watch?v=hnXPpndQKco">dunked</a>
-  Linus Torvalds in a dunk tank :)
-</p>
-<h1>HISTORY</h1>
-<p class="subtext bottomcut">
+<ul class="man-list depth-3">
+  <li>I'm an avid
+    <a href="http://www.parkrun.com.au/results/athleteresultshistory/?athleteNumber=1591603">parkrun</a>
+    <a href="https://www.strava.com/athletes/255792">runner</a></li>
+  <li>Also, the only person to
+    <a href="https://www.youtube.com/watch?v=0MCVHKU0-bE">have</a>
+    <a href="https://www.youtube.com/watch?v=hnXPpndQKco">dunked</a>
+    Linus Torvalds in a dunk tank :)</li>
+</ul>
+
+<h2>HISTORY</h2>
+<p class="bottomcut">
   * <a href="http://redhat.com/">Red Hat</a>
 </p>
-<p class="doublesubtext">
-  - Software Engineering Manager<br>
-  - Principal Software Engineer
-</p>
-<p class="subtext bottomcut">
+<ul class="roles">
+  <li>Software Engineering Manager</li>
+  <li>Principal Software Engineer</li>
+</ul>
+<p class="bottomcut">
   * <a href="http://aligent.com.au/">Aligent</a>
 </p>
-<p class="doublesubtext">
-  - Software Development Manager
-</p>
-<p class="subtext bottomcut">
+<ul class="roles">
+  <li>Software Development Manager</li>
+</ul>
+<p class="bottomcut">
   * <a href="http://rackspace.com/">Rackspace</a>
 </p>
-<p class="doublesubtext">
-  - Software Development Manager<br>
-  - Senior Software Engineer
+<ul class="roles">
+  <li>Software Development Manager</li>
+  <li>Senior Software Engineer</li>
+</ul>
+<p class="bottomcut">
+  * <a href="http://www.on.net">Internode</a> (now TPG Telecom)
 </p>
-<p class="subtext bottomcut">
-  * <a href="http://www.on.net">Internode</a><br>
-  &nbsp;&nbsp;(now a wholly owned subsidiary of
-  <a href="https://tpg.com.au/">TPG</a>)
-</p>
-<p class="doublesubtext">
-  - Software Architect<br>
-  - Software Team Lead
-</p>
-<p class="subtext bottomcut">
+<ul class="roles">
+  <li>Software Architect</li>
+  <li>Software Team Lead</li>
+</ul>
+<p class="bottomcut">
   * <a href="http://www.motorola.com/">Motorola</a>
 </p>
-<p class="doublesubtext">
-  - Senior Software Architect<br>
-  - Software Team Lead<br>
-  - Senior Staff Engineer<br>
-  - Senior Software Engineer
-</p>
-<p class="subtext bottomcut">
+<ul class="roles">
+  <li>Senior Software Architect</li>
+  <li>Software Team Lead</li>
+  <li>Senior Staff Engineer</li>
+  <li>Senior Software Engineer</li>
+</ul>
+<p class="bottomcut">
   * <a href="http://www.baesystems.com.au/">BAE Systems</a>
 </p>
-<p class="doublesubtext">
-  - Software Team Lead<br>
-  - Senior Software Engineer
+<ul class="roles">
+  <li>Software Team Lead</li>
+  <li>Senior Software Engineer</li>
+</ul>
+
+<h2>COLOPHON</h2>
+<p>
+  This resume is modelled on a man page &mdash; an idea I first saw from
+Major Hayden, a Rackspace colleague at the time. See his original at
+<a href="https://majorhayden.com/">majorhayden.com</a>.
 </p>
 
-<h1>COLOPHON</h1>
-<p class="subtext">
-  I first saw the idea of presenting your resume as a man page from a
-  colleague while working at Rackspace.  Major is a super smart, really nice
-  guy.  See his original page at <a href="https://majorhayden.com/">
-  majorhayden.com</a>.
+<h2>COPYRIGHT</h2>
+<p>
+  &copy; <time datetime="2026">2026</time> Michael Davies.
 </p>
 
-<h1>SEE ALSO</h1>
-<p class="subtext">
-  * E-mail:      michael at the hyphen davies dot net<br>
-  * Blog:        <a href="https://michaeldavies.org">michaeldavies.org</a><br>
-  * Github:      <a href="https://github.com/mrda">https://github.com/mrda</a><br>
-  * LinkedIn:    <a href="https://www.linkedin.com/in/michaeldavies/">
- https://www.linkedin.com/in/michaeldavies/</a><br>
-  * References available on request.<br>
-</p>
+<h2>SEE ALSO</h2>
+<ul class="man-list">
+  <li>E-mail:      michael at the hyphen davies dot net</li>
+  <li>Blog:        <a href="https://michaeldavies.org">michaeldavies.org</a></li>
+  <li>GitHub:      <a href="https://github.com/mrda">https://github.com/mrda</a></li>
+  <li>LinkedIn:    <a href="https://www.linkedin.com/in/michaeldavies/">
+  https://www.linkedin.com/in/michaeldavies/</a></li>
+</ul>
 
-<pre class="manheader">MRDA(7)                               2026-08-27                                   MRDA(7)
-</pre>
+<pre class="manheader">MRDA(7)                               2026-12-11                                 MRDA(7)</pre>
+</main>
 
-<p class="footer">
-  &copy; 2026 Michael Davies
-</p>
 </body>
 </html>
